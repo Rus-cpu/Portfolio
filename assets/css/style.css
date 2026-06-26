@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+}
+
+ul {
+   display: flex;
+    flex-flow: row nowrap;
+    justify-content: left; 
+}
+
+#nav-img {
+    display: absolute;
+    height: 100px;
+    width: 150px;
+}
+
+body {
+  background-color: #ebebd3;
+  height: 100vh;
+}
+
+#sec-1 {
+  height: 100vh;
+  text-align: center;
+  background-color: #083d77;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+h1 {
+  color: aqua;
+}
